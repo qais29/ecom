@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>shopping site - E-Commerce Store</title>
+  <link rel="stylesheet" href="ecom.css">
+</head>
+<body>
+  <!-- ====== HEADER ====== -->
+  <header>
+    <div class="logo">shopping site</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#cart">Cart (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ====== HERO SECTION ====== -->
+  <section id="home" class="hero">
+    <!-- Replace with banner image (Fashion model / Clothing background) -->
+     
+    <h1>Style That Speaks</h1>
+    <p>Trendy Clothes & Accessories at Best Prices</p>
+    <a href="#shop" class="btn">Shop Now</a>
+  </section>
+
+  <!-- ====== SHOP SECTION ====== -->
+  <section id="shop" class="shop">
+    <h2>Our Products</h2>
+    <div class="products" id="product-list">
+      <!-- Products will be injected by JS -->
+    </div>
+  </section>
+
+  <!-- ====== CART SECTION ====== -->
+  <section id="cart" class="cart">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <div class="cart-total">
+      Total: ₹<span id="cart-total">0</span>
+    </div>
+    <button class="btn" id="checkout-btn">Checkout</button>
+  </section>
+
+  <!-- ====== CHECKOUT FORM ====== -->
+  <section id="checkout" class="checkout hidden">
+    <h2>Checkout</h2>
+    <form id="checkout-form">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Address" required>
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+  </section>
+
+  <footer>
+  </footer>
+
+  <script src="ecom.js"></script>
+</body>
+</html>
